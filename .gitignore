@@ -1,0 +1,15 @@
+# Ignore everything by default
+/*
+
+# Allow only root .gitignore, README.md, pubspec.yaml, and lib/
+!/.gitignore
+!/README.md
+!/pubspec.yaml
+!/lib/
+!/lib/*/
+!/lib/**
+
+# Still ignore OS junk inside lib/
+.DS_Store
+Thumbs.db
+Desktop.ini
